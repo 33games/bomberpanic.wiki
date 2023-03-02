@@ -1,12 +1,10 @@
 Workflow of menus: intro, high scores, end game, etc.
 ##HUD Analysis 
-each area of the in-game UI explained.
-
-The UI of Bomberman is devided in two parts that are exacly equal, one for each player. Each of this UI is composed by five elements:
+The UI of Bomberman is devided in two parts that are exacly equal, one for each player or IA. Each of this UI is composed by five elements:
 
 >**Score:** The number of points that the current player has accuiered in one particular game.
->**Next bombers:** The next group of bombers
->**Fire Potency:** The power of the fire.
+>**Next bombermans:** The next group of bombers or bombs that will pop up.
+>**Fire Potency:** The power of the current fire.
 >**Field:** The place where all the bombermans and bombs are placed and interact with each other.
 >****
 
