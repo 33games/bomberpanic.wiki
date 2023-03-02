@@ -1,4 +1,6 @@
-Workflow of menus: intro, high scores, end game, etc.
+### Workflow of menus
+
+The game begins with an intro with the title of the game and a buton to start a game. Then another menu pops up and the different game mode apear with an option to read the instrucions of the game. Once in the in-game when one of the two players losses, it apears a character in both players half of the screen stating wich one is the winner and wich one is the loser. Finaly, when the game is over it returns to the game mode selection menu.
 
 ### HUD Analysis 
 
