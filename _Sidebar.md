@@ -1,0 +1,1 @@
+* [Welcome page](https://github.com/33games/bomberpanic/wiki/Welcome-page)
