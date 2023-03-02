@@ -13,5 +13,4 @@ The UI of Bomberman is devided in two parts that are exacly equal, one for each 
 ![](https://upload.wikimedia.org/wikipedia/en/d/d0/PCE_Super_CD-ROM%C2%B2_Bomberman_-_Panic_Bomber_%28Bonb%C4%81man_-_Panikku_Bonb%C4%81%29.png)
 - Spreadshit of all the UI elements: typos, buttons, bars, icons, etc.
 ***
-![](https://upload.wikimedia.org/wikipedia/en/d/d0/PCE_Super_CD-ROM%C2%B2_Bomberman_-_Panic_Bomber_%28Bonb%C4%81man_-_Panikku_Bonb%C4%81%29.png)
 https://www.spriters-resource.com/gamecube/bombermanland2/sheet/163200/
