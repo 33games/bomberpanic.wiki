@@ -1,4 +1,4 @@
-* [Welcome page](https://github.com/33games/bomberpanic/wiki/Welcome-page)
+* [Welcome page](https://github.com/33games/bomberpanic/wiki)
 * [General analysis](https://github.com/33games/bomberpanic/wiki/General-analysis)
 * [Design](https://github.com/33games/bomberpanic/wiki/Design)
 * [UI](https://github.com/33games/bomberpanic/wiki/UI)
