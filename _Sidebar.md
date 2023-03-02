@@ -1,1 +1,6 @@
 * [Welcome page](https://github.com/33games/bomberpanic/wiki/Welcome-page)
+* [General analysis](https://github.com/33games/bomberpanic/wiki/General-analysis)
+* [Design](https://github.com/33games/bomberpanic/wiki/Design)
+* [UI](https://github.com/33games/bomberpanic/wiki/UI)
+* [Audio](https://github.com/33games/bomberpanic/wiki/Audio)
+* [Art](https://github.com/33games/bomberpanic/wiki/Art)
