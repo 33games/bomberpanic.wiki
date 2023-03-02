@@ -11,4 +11,6 @@ The UI of Bomberman is devided in two parts that are exacly equal, one for each 
 >****
 
 - Spreadshit of all the UI elements: typos, buttons, bars, icons, etc.
+***
+
 https://www.spriters-resource.com/gamecube/bombermanland2/sheet/163200/
