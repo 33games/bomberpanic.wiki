@@ -1,6 +1,6 @@
 Workflow of menus: intro, high scores, end game, etc.
 
-# HUD Analysis 
+## HUD Analysis 
 
 The UI of Bomberman is devided in two parts that are exacly equal, one for each player or IA. Each of this UI is composed by five elements:
 
