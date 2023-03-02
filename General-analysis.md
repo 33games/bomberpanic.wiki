@@ -2,7 +2,7 @@ Bomberman: Panic Bomber is a falling block game based on the Bomberman franchise
 
 When it first came out to the PC Engine SUPER CD and shortly after for the NeoGeo CD it received mixed to positive reception, but the Virtual Boy version was received with mixed reception for its handling of the platform's visual capabilities. In general, The Neo Geo version of Panic Bomber was a moderate success in Japan but there is no actual numbers of the global sales of the game and it did not recieve any award.
 
-## Technical profile
+### Technical profile
 
 Orientation: Horizontal
 Type: Raster: Standard Resolution
