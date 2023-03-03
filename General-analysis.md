@@ -12,9 +12,6 @@ CPU: Motorola MC68000, Zilog Z80
 
 ### History of the game
 
-_Battle for Peace, Bomberman!!_
-It is the near future. In the corner of the galaxy lies the Nogisusu_Star, naturally blessed with peace, where everybody lives quietly. But one day, of course, monster underlings of Maou Bugler began laying waste to the star. Bugler boarded a floating castle in the sky in order to get revenge on Bomberman, who lives peacefully on this star. To restore peace to Nogisusu, Bomberman must once again embark on an adventurous journey, heading toward the floating castle suspended above the northern mountains.
-
 **Original creators**
 
 The Game was realesed on December 22, 1994 developed and published by Hudson Soft . It was later released for the Neo Geo, Super Famicom, Sharp X68000, FM Towns, NEC PC-9821, Virtual Boy, and PlayStation Portable.
