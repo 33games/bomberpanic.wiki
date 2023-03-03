@@ -5,7 +5,9 @@ When it first came out to the PC Engine SUPER CD and shortly after for the NeoGe
 ### Technical profile
 
 Orientation: Horizontal
+
 Type: Raster: Standard Resolution
+
 CPU: Motorola MC68000, Zilog Z80
 
 ### History of the game
