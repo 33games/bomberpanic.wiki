@@ -18,5 +18,5 @@ The Game was realesed on December 22, 1994 developed and published by Hudson Sof
 
 **History of versions**
 
-The fisrt version to launch to the market was the PC Engine Super CD version.
+The first version to launch to the market was the PC Engine Super CD version.
 Shortly later, the Neo Geo version trimmed the roster substantially; some foes were removed and the oponent characters of the Story Mode Bugler and Kurobom swapped places. In addition, the PC Engine version contained another mode in which the player must complete the instructions given (for example, pop a given number of bombers or perform a certain combo).
