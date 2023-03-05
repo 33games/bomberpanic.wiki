@@ -8,5 +8,7 @@ The game's art style as well as the tone is cartoony with a bit of sci-fi ambien
 ![](https://github.com/33games/bomberpanic/blob/main/Sprites/Effects%20Sheets.png)
 
 # Level art
-- Level art: Analysis of each level art and it’s tileset ready to be used as a png.
-- Only use power of two image resolutions (256x256, 128x64, ...).
+
+The level consist in a 1 vs 1 in which each player have his area in where the bombs will fall until the hole area get covered with all bombs. On top of the image are the score bar that increase while the player destroy the bombs. 
+
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/222977212-16f94acc-e2e1-41e2-807c-35cf5ceb6868.png)
