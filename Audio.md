@@ -1,6 +1,4 @@
 # Music
-- Music: List of each music track with a screenshot of the area where it plays (use ogg format).
-
 [Neo-Geo Opening Song](https://github.com/33games/bomberpanic/blob/main/Game%20Music/01%20Neo-Geo%20Opening%20Theme.ogg):
 
 [Game Title](https://github.com/33games/bomberpanic/blob/main/Game%20Music/02%20Title.ogg):
