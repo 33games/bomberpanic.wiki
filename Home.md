@@ -2,7 +2,15 @@
 Bomberman: Panic Bomber is a falling blocks puzzle game based on the Bomberman franchise. The goal of the game is essentially to cause your opponent to lose by causing their gameplay field to fill to the top with objects.
 
 # The team
-Marc Avante (MarcoXAvante), Pol Álvarez (Polixat), Pol Celaya (pcelaya), Ivan Molins y Ali.
+Marc Avante ([MarcoXAvante](https://github.com/MarcoXAvante))
+
+Pol Álvarez ([Polixat](https://github.com/Polixat))
+
+Pol Celaya ([pcelaya](https://github.com/pcelaya))
+
+Ivan Molins ([vnmolins](https://github.com/vnmolins))
+
+Ali.
 
 # Index
 
