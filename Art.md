@@ -2,7 +2,6 @@
 The game's art style as well as the tone is cartoony.
 
 # Sprites
-- Sprites: All sprite sheets as png with transparency: characters, items explosions, etc. This should include all animations and be ordered correctly.
 
 ![](https://github.com/33games/bomberpanic/blob/main/Sprites/Bomberman%20-%20Panic%20Bomber%20Icons.png)
 
