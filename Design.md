@@ -9,13 +9,12 @@ The game has 3 types of blocks:
 - Bombs: They appear periodically and once you match 3 bombermans. They can be lit by a lit bomb and explore.
 - Rubble: Appears once the enemy makes a bomb explore. Can only be eliminated by bombs and fills up the bottom of the screen.
 
+The main story mode consists on different battles against opponents of increasing difficulty. The only thing that changes is the sprite of your opponent and the music.
 
 # Gameplay
-Describe the mechanics of how the player actually plays the game. What rules
-does the game implement? What objects need to be defined, what events need to be raised,
-and what actions are fired for each event? It may be useful to break the objects down into
-subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects (walls,
-doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
+Match 3 bombermans of the same color. When you do, you get a bomb. When you get a lit bomb, you can blow up all the other bombs and create debris for the opponent.
+
+As a player, you can move the blocks of bombermans and rotate them.
 
 # Controls
 - Left/right arrows: Move the blocks.
