@@ -19,4 +19,4 @@ Ivan Molins ([vnmolins](https://github.com/vnmolins))
 * [Audio](https://github.com/33games/bomberpanic/wiki/Audio)
 * [Art](https://github.com/33games/bomberpanic/wiki/Art)
 
-- Team photo.
+![](https://github.com/33games/bomberpanic/blob/main/33Games.png)
