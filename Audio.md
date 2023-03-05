@@ -56,9 +56,11 @@
 [Here Comes the New Challenger](https://github.com/33games/bomberpanic/blob/main/Game%20Music/21-Here-Comes-a-New-Challenger.ogg):
 
 [Chain Combo](https://github.com/33games/bomberpanic/blob/main/Game%20Music/22-6-Chain-Combo.ogg):
+
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Chain%20Combo.JPG)
 
 [Danger](https://github.com/33games/bomberpanic/blob/main/Game%20Music/23-Danger.ogg):
+
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Danger.JPG)
 
 [Game Over](https://github.com/33games/bomberpanic/blob/main/Game%20Music/24-Game-Over.ogg):
