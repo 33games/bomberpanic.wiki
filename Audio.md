@@ -45,8 +45,6 @@
 [Stage 9](https://github.com/33games/bomberpanic/blob/main/Game%20Music/16%20Stage%209.ogg):
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Stage%209.JPG)
 
-[VS Mode](https://github.com/33games/bomberpanic/blob/main/Game%20Music/17-VS-Mode.ogg):
-
 [Win theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/18-Win.ogg) and [Lose theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/19-Lose.ogg):
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Win%20lose.JPG)
 
@@ -67,6 +65,7 @@
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Game%20Over.JPG)
 
 [High Score](https://github.com/33games/bomberpanic/blob/main/Game%20Music/25-High-Score.ogg):
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/High%20Score.JPG)
 
 [Ending](https://github.com/33games/bomberpanic/blob/main/Game%20Music/26-Ending.ogg):
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Ending.JPG)
