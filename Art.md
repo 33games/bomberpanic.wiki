@@ -1,5 +1,5 @@
 # Mood Analysis
-The game's art style as well as the tone is cartoony.
+The game's art style as well as the tone is cartoony with a bit of sci-fi ambientation.
 
 # Sprites
 
