@@ -18,5 +18,6 @@ subcategories - player character, 'non-player characters' (e.g. 'monsters'), roo
 doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller objects etc.
 
 # Controls
-Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
+- Left/right arrows: Move the blocks.
+- Down arrow: Make the blocks fall faster.
+- Control key: Rotate the blocks.
