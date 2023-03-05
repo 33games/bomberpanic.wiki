@@ -1,11 +1,19 @@
 # Music
 [Neo-Geo Opening Song](https://github.com/33games/bomberpanic/blob/main/Game%20Music/01%20Neo-Geo%20Opening%20Theme.ogg):
 
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Neo-Geo%20op.JPG)
+
 [Game Title](https://github.com/33games/bomberpanic/blob/main/Game%20Music/02%20Title.ogg):
+
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Panic_Bomber_Bomberman_Logo.png)
 
 [How to Play](https://github.com/33games/bomberpanic/blob/main/Game%20Music/03%20How%20to%20Play.ogg):
 
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/How%20to%20play.JPG)
+
 [Ranking](https://github.com/33games/bomberpanic/blob/main/Game%20Music/04%20Ranking.ogg):
+
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Ranking.JPG)
 
 [Title MVS](https://github.com/33games/bomberpanic/blob/main/Game%20Music/05%20Title%20MVS.ogg):
 
@@ -13,11 +21,18 @@
 
 [Ready](https://github.com/33games/bomberpanic/blob/main/Game%20Music/07%20Ready.ogg):
 
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Ready.JPG)
+
 [Stage 1](https://github.com/33games/bomberpanic/blob/main/Game%20Music/08%20Stage%201.ogg):
+
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/stage%20start.JPG)
 
 [Stage 2](https://github.com/33games/bomberpanic/blob/main/Game%20Music/09%20Stage%202.ogg):
 
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/stage%202.JPG)
+
 [Stage 3](https://github.com/33games/bomberpanic/blob/main/Game%20Music/10%20Stage%203.ogg):
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Stage%203.JPG)
 
 [Stage 4](https://github.com/33games/bomberpanic/blob/main/Game%20Music/11%20Stage%204.ogg):
 
@@ -33,11 +48,13 @@
 
 [VS Mode](https://github.com/33games/bomberpanic/blob/main/Game%20Music/17-VS-Mode.ogg):
 
-[Win theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/18-Win.ogg):
+[Win theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/18-Win.ogg) and [Lose theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/19-Lose.ogg):
 
-[Lose theme](https://github.com/33games/bomberpanic/blob/main/Game%20Music/19-Lose.ogg):
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Win%20lose.JPG)
 
 [Stage Clear](https://github.com/33games/bomberpanic/blob/main/Game%20Music/20-Stage-Clear.ogg):
+
+![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Stage%20Clear.JPG)
 
 [Here Comes the New Challenger](https://github.com/33games/bomberpanic/blob/main/Game%20Music/21-Here-Comes-a-New-Challenger.ogg):
 
