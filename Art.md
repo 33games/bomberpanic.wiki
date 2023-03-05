@@ -3,9 +3,8 @@ The game's art style as well as the tone is cartoony with a bit of sci-fi ambien
 
 # Sprites
 
-![](https://github.com/33games/bomberpanic/blob/main/Sprites/Bomberman%20-%20Panic%20Bomber%20Icons.png)
+![](https://github.com/33games/bomberpanic/blob/main/Sprites/sprites.png)
 
-![](https://github.com/33games/bomberpanic/blob/main/Sprites/Effects%20Sheets.png)
 
 # Level art
 
