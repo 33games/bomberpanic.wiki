@@ -10,8 +10,6 @@ Pol Celaya ([pcelaya](https://github.com/pcelaya))
 
 Ivan Molins ([vnmolins](https://github.com/vnmolins))
 
-Ali.
-
 # Index
 
 * [Welcome page](https://github.com/33games/bomberpanic/wiki)
