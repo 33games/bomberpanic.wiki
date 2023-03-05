@@ -3,6 +3,7 @@
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Neo-Geo%20op.JPG)
 
 [Game Title](https://github.com/33games/bomberpanic/blob/main/Game%20Music/02%20Title.ogg):
+
 ![](https://github.com/33games/bomberpanic/blob/main/Screenshot/Panic_Bomber_Bomberman_Logo.png)
 
 [How to Play](https://github.com/33games/bomberpanic/blob/main/Game%20Music/03%20How%20to%20Play.ogg):
